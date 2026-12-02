@@ -45,7 +45,7 @@ def main() -> None:
     text = re.sub(r'<.+?>', ' ', text)
     domains = re.findall(r'[-\w]+\.[-\w.]+', text)
     # TODO: possible redirection
-    COUNT = len(PREFIX := ['18comic.vip', '18comic.ink', 'jmcomic-zzz.one', 'jmcomic-zzz.org'])
+    COUNT = len(PREFIX := ['18comic.vip', 'jmcomic-zzz.one', 'jmcomic-zzz.org'])
     assert domains[:COUNT] == PREFIX
     assert len(domains) > COUNT
     result = ','.join(domains := list(map(str.lower, domains[COUNT:])))
